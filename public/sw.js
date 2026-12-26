@@ -1,5 +1,5 @@
 /* Only public fallback assets are cached. Never cache guest data or submissions. */
-const CACHE = 'fdb-public-v1';
+const CACHE = 'fdb-public-v2';
 const ASSETS = ['/offline.html', '/icons/icon-192.png', '/icons/icon-512.png', '/icons/maskable-512.png', '/icons/apple-touch-icon.png'];
 const assetPaths = new Set(ASSETS);
 self.addEventListener('install', event => {
